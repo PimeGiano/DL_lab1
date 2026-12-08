@@ -1,0 +1,47 @@
+{
+  "id": 1353,
+  "file": "000000001353.jpg",
+  "counts": {
+    "gt": 7,
+    "tiny": 4,
+    "nano": 1
+  },
+  "frequent": [
+    {
+      "category": "person",
+      "gt": 10777,
+      "tiny_recall": 0.6281896631715691,
+      "nano_recall": 0.5551637747053911
+    },
+    {
+      "category": "car",
+      "gt": 1918,
+      "tiny_recall": 0.45881126173096975,
+      "nano_recall": 0.3607924921793535
+    },
+    {
+      "category": "chair",
+      "gt": 1771,
+      "tiny_recall": 0.3156408808582722,
+      "nano_recall": 0.20327498588368154
+    },
+    {
+      "category": "book",
+      "gt": 1129,
+      "tiny_recall": 0.12843224092116917,
+      "nano_recall": 0.06111603188662533
+    },
+    {
+      "category": "bottle",
+      "gt": 1013,
+      "tiny_recall": 0.3405725567620928,
+      "nano_recall": 0.2063178677196446
+    },
+    {
+      "category": "cup",
+      "gt": 895,
+      "tiny_recall": 0.3843575418994413,
+      "nano_recall": 0.2837988826815642
+    }
+  ]
+}

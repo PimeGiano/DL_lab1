@@ -1,0 +1,32 @@
+{
+  "train2017.zip": {
+    "source": "PAI/COCO2017",
+    "bytes": 19336861798,
+    "sha256": "69a8bb58ea5f8f99d24875f21416de2e9ded3178e903f1f7603e283b9e06d929",
+    "jpeg_count": 118287
+  },
+  "val2017.zip": {
+    "source": "PAI/COCO2017",
+    "bytes": 815585330,
+    "sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05",
+    "jpeg_count": 5000
+  },
+  "annotations_trainval2017.zip": {
+    "source": "PAI/COCO2017",
+    "bytes": 252907541,
+    "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+    "jpeg_count": 0
+  },
+  "test2017.zip": {
+    "source": "YepingZhao/COCO2017",
+    "bytes": 6646970404,
+    "sha256": "c7908c3c9f94ba2f3340ebbeec58c25db6be8774f18d68c2f15d0e369d95baba",
+    "jpeg_count": 40670
+  },
+  "image_info_test2017.zip": {
+    "source": "YepingZhao/COCO2017",
+    "bytes": 1144034,
+    "sha256": "e52f412dd7195ac8f98d782b44c6dd30ea10241e9f42521f67610fbe055a74f8",
+    "jpeg_count": 0
+  }
+}

@@ -30,5 +30,6 @@ def summary(folder):
                         for name,x in zip(("decode","preprocess","infer_and_copies","postprocess"),stages)})
 if __name__=="__main__":
     root=Path(__file__).resolve().parent
-    data={f.name:summary(f) for f in (root/"measurements").iterdir() if f.is_dir()}
+    data={f.name:summary(f) for f in (root/"measurements").iterdir() if f.is_dir() and not f.name.startswith("blind_")}
     print(json.dumps(data,indent=2))
+

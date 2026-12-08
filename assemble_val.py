@@ -3,12 +3,13 @@ import argparse
 import json
 import zipfile
 from pathlib import Path
+from archives import annotations as annotation_archive
 
 root=Path(__file__).resolve().parent
 parser=argparse.ArgumentParser()
 parser.add_argument("archive",type=Path)
 args=parser.parse_args()
-with zipfile.ZipFile(root/"data/val.zip") as annotations:
+with zipfile.ZipFile(annotation_archive(root)) as annotations:
     data=json.loads(annotations.read("annotations/instances_val2017.json"))
 images=sorted(data["images"],key=lambda i:i["id"])
 with zipfile.ZipFile(args.archive) as archive:

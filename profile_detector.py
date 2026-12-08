@@ -20,7 +20,7 @@ def prepare(raw):
 
 def finish(output, geometry):
     start = clock()
-    detections = model.postprocess(output, geometry)
+    detections = model.postprocess(output, geometry, with_scores=True)
     return detections, clock()-start
 
 
@@ -58,7 +58,7 @@ def execute(batch, pipeline, before, after):
 
 def score(detections, truths, categories):
     used, ious, fp = set(), [], 0
-    for cls, box in detections:
+    for cls, box, confidence in detections:
         best, best_iou, crowd = None, 0, False
         for annotation in truths:
             if annotation['category_id'] != categories[cls] or annotation['id'] in used:
@@ -93,6 +93,7 @@ if __name__ == '__main__':
     gt = defaultdict(list)
     for a in data['annotations']:
         gt[a['image_id']].append(a)
+    predictions = []
     timings, ious, elapsed, fp = [], [], 0, 0
     with ThreadPoolExecutor(1) as before, ThreadPoolExecutor(1) as after:
         for offset in range(0,len(data['images']),25):
@@ -104,9 +105,13 @@ if __name__ == '__main__':
             elapsed += duration
             timings.extend(stages)
             for item,detections in zip(group,results):
+                for cls, box, confidence in detections:
+                    x, y, xx, yy = map(float, box)
+                    predictions.append(dict(image_id=item["id"], category_id=categories[cls],
+                                            bbox=[x,y,xx-x,yy-y], score=confidence))
                 matches, errors = score(detections,gt[item['id']],categories)
                 ious.extend(matches)
                 fp += errors
-    args.output.write_text(json.dumps(dict(images=[i['id'] for i in data['images']],tp=len(ious),fp=fp,
+    args.output.write_text(json.dumps(dict(predictions=predictions,images=[i['id'] for i in data['images']],tp=len(ious),fp=fp,
         gt=sum(not a['iscrowd'] for a in data['annotations']),iou_sum=sum(ious),seconds=elapsed,
         stages_ms=(1000*np.array(timings)).tolist(),rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)))

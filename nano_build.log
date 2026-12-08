@@ -1,0 +1,356 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v8201] # /usr/src/tensorrt/bin/trtexec --onnx=nano.onnx --saveEngine=nano.engine --workspace=256 --fp16 --buildOnly
+[12/23/2025-20:50:03] [I] === Model Options ===
+[12/23/2025-20:50:03] [I] Format: ONNX
+[12/23/2025-20:50:03] [I] Model: nano.onnx
+[12/23/2025-20:50:03] [I] Output:
+[12/23/2025-20:50:03] [I] === Build Options ===
+[12/23/2025-20:50:03] [I] Max batch: explicit batch
+[12/23/2025-20:50:03] [I] Workspace: 256 MiB
+[12/23/2025-20:50:03] [I] minTiming: 1
+[12/23/2025-20:50:03] [I] avgTiming: 8
+[12/23/2025-20:50:03] [I] Precision: FP32+FP16
+[12/23/2025-20:50:03] [I] Calibration: 
+[12/23/2025-20:50:03] [I] Refit: Disabled
+[12/23/2025-20:50:03] [I] Sparsity: Disabled
+[12/23/2025-20:50:03] [I] Safe mode: Disabled
+[12/23/2025-20:50:03] [I] DirectIO mode: Disabled
+[12/23/2025-20:50:03] [I] Restricted mode: Disabled
+[12/23/2025-20:50:03] [I] Save engine: nano.engine
+[12/23/2025-20:50:03] [I] Load engine: 
+[12/23/2025-20:50:03] [I] Profiling verbosity: 0
+[12/23/2025-20:50:03] [I] Tactic sources: Using default tactic sources
+[12/23/2025-20:50:03] [I] timingCacheMode: local
+[12/23/2025-20:50:03] [I] timingCacheFile: 
+[12/23/2025-20:50:03] [I] Input(s)s format: fp32:CHW
+[12/23/2025-20:50:03] [I] Output(s)s format: fp32:CHW
+[12/23/2025-20:50:03] [I] Input build shapes: model
+[12/23/2025-20:50:03] [I] Input calibration shapes: model
+[12/23/2025-20:50:03] [I] === System Options ===
+[12/23/2025-20:50:03] [I] Device: 0
+[12/23/2025-20:50:03] [I] DLACore: 
+[12/23/2025-20:50:03] [I] Plugins:
+[12/23/2025-20:50:03] [I] === Inference Options ===
+[12/23/2025-20:50:03] [I] Batch: Explicit
+[12/23/2025-20:50:03] [I] Input inference shapes: model
+[12/23/2025-20:50:03] [I] Iterations: 10
+[12/23/2025-20:50:03] [I] Duration: 3s (+ 200ms warm up)
+[12/23/2025-20:50:03] [I] Sleep time: 0ms
+[12/23/2025-20:50:03] [I] Idle time: 0ms
+[12/23/2025-20:50:03] [I] Streams: 1
+[12/23/2025-20:50:03] [I] ExposeDMA: Disabled
+[12/23/2025-20:50:03] [I] Data transfers: Enabled
+[12/23/2025-20:50:03] [I] Spin-wait: Disabled
+[12/23/2025-20:50:03] [I] Multithreading: Disabled
+[12/23/2025-20:50:03] [I] CUDA Graph: Disabled
+[12/23/2025-20:50:03] [I] Separate profiling: Disabled
+[12/23/2025-20:50:03] [I] Time Deserialize: Disabled
+[12/23/2025-20:50:03] [I] Time Refit: Disabled
+[12/23/2025-20:50:03] [I] Skip inference: Enabled
+[12/23/2025-20:50:03] [I] Inputs:
+[12/23/2025-20:50:03] [I] === Reporting Options ===
+[12/23/2025-20:50:03] [I] Verbose: Disabled
+[12/23/2025-20:50:03] [I] Averages: 10 inferences
+[12/23/2025-20:50:03] [I] Percentile: 99
+[12/23/2025-20:50:03] [I] Dump refittable layers:Disabled
+[12/23/2025-20:50:03] [I] Dump output: Disabled
+[12/23/2025-20:50:03] [I] Profile: Disabled
+[12/23/2025-20:50:03] [I] Export timing to JSON file: 
+[12/23/2025-20:50:03] [I] Export output to JSON file: 
+[12/23/2025-20:50:03] [I] Export profile to JSON file: 
+[12/23/2025-20:50:03] [I] 
+[12/23/2025-20:50:03] [I] === Device Information ===
+[12/23/2025-20:50:03] [I] Selected Device: NVIDIA Tegra X1
+[12/23/2025-20:50:03] [I] Compute Capability: 5.3
+[12/23/2025-20:50:03] [I] SMs: 1
+[12/23/2025-20:50:03] [I] Compute Clock Rate: 0.9216 GHz
+[12/23/2025-20:50:03] [I] Device Global Memory: 3956 MiB
+[12/23/2025-20:50:03] [I] Shared Memory per SM: 64 KiB
+[12/23/2025-20:50:03] [I] Memory Bus Width: 64 bits (ECC disabled)
+[12/23/2025-20:50:03] [I] Memory Clock Rate: 0.01275 GHz
+[12/23/2025-20:50:03] [I] 
+[12/23/2025-20:50:03] [I] TensorRT version: 8.2.1
+[12/23/2025-20:50:04] [I] [TRT] [MemUsageChange] Init CUDA: CPU +229, GPU +0, now: CPU 248, GPU 2777 (MiB)
+[12/23/2025-20:50:05] [I] [TRT] [MemUsageSnapshot] Begin constructing builder kernel library: CPU 248 MiB, GPU 2805 MiB
+[12/23/2025-20:50:05] [I] [TRT] [MemUsageSnapshot] End constructing builder kernel library: CPU 278 MiB, GPU 2835 MiB
+[12/23/2025-20:50:05] [I] Start parsing network model
+[12/23/2025-20:50:05] [I] [TRT] ----------------------------------------------------------------
+[12/23/2025-20:50:05] [I] [TRT] Input filename:   nano.onnx
+[12/23/2025-20:50:05] [I] [TRT] ONNX IR version:  0.0.6
+[12/23/2025-20:50:05] [I] [TRT] Opset version:    11
+[12/23/2025-20:50:05] [I] [TRT] Producer name:    pytorch
+[12/23/2025-20:50:05] [I] [TRT] Producer version: 1.7
+[12/23/2025-20:50:05] [I] [TRT] Domain:           
+[12/23/2025-20:50:05] [I] [TRT] Model version:    0
+[12/23/2025-20:50:05] [I] [TRT] Doc string:       
+[12/23/2025-20:50:05] [I] [TRT] ----------------------------------------------------------------
+[12/23/2025-20:50:05] [W] [TRT] onnx2trt_utils.cpp:366: Your ONNX model has been generated with INT64 weights, while TensorRT does not natively support INT64. Attempting to cast down to INT32.
+[12/23/2025-20:50:05] [W] [TRT] onnx2trt_utils.cpp:392: One or more weights outside the range of INT32 was clamped
+[12/23/2025-20:50:06] [I] Finish parsing network model
+[12/23/2025-20:50:06] [I] [TRT] ---------- Layers Running on DLA ----------
+[12/23/2025-20:50:06] [I] [TRT] ---------- Layers Running on GPU ----------
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_4
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_9
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_14
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_19
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_24
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_29
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_34
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Slice_39
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 672 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_41
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_42), Mul_43)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_44
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_45), Mul_46)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_47
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_48), Mul_49)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_50 || Conv_53
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_51), Mul_52)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_54), Mul_55)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_56
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_57), Mul_58)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_59
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_60), Mul_61)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_62
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_63), Mul_64), Add_65)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 716 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_67
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_68), Mul_69)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_70
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_71), Mul_72)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_73
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_74), Mul_75)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_76 || Conv_79
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_77), Mul_78)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_80), Mul_81)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_82
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_83), Mul_84)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_85
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_86), Mul_87)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_88
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_89), Mul_90), Add_91)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_92
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_93), Mul_94)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_95
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_96), Mul_97)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_98
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_99), Mul_100), Add_101)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_102
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_103), Mul_104)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_105
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_106), Mul_107)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_108
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_109), Mul_110), Add_111)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_113
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_114), Mul_115)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_116
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_117), Mul_118)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_119
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_120), Mul_121)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_122 || Conv_125
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_123), Mul_124)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_126), Mul_127)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_128
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_129), Mul_130)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_131
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_132), Mul_133)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_134
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_135), Mul_136), Add_137)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_138
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_139), Mul_140)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_141
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_142), Mul_143)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_144
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_145), Mul_146), Add_147)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_148
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_149), Mul_150)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_151
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_152), Mul_153)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_154
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(PWN(Sigmoid_155), Mul_156), Add_157)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_159
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_160), Mul_161)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_162
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_163), Mul_164)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_165
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_166), Mul_167)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_168
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_169), Mul_170)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] MaxPool_171
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] MaxPool_172
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] MaxPool_173
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 853 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 854 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 855 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 856 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_175
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_176), Mul_177)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_178 || Conv_181
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_179), Mul_180)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_182), Mul_183)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_184
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_185), Mul_186)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_187
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_188), Mul_189)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_190
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_191), Mul_192)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_194
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_195), Mul_196)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_197
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_198), Mul_199)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Resize_201
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 895 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_203 || Conv_206
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_204), Mul_205)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_207), Mul_208)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_209
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_210), Mul_211)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_212
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_213), Mul_214)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_215
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_216), Mul_217)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_219
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_220), Mul_221)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_222
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_223), Mul_224)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Resize_226
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 930 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_228 || Conv_231
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_229), Mul_230)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_232), Mul_233)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_234
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_235), Mul_236)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_237
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_238), Mul_239)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_240
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_241), Mul_242)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_244
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_245), Mul_246)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_247
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_248), Mul_249)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_250
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_251), Mul_252)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 925 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_254 || Conv_257
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_255), Mul_256)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_258), Mul_259)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_260
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_261), Mul_262)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_263
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_264), Mul_265)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_266
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_267), Mul_268)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_270
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_271), Mul_272)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_273
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_274), Mul_275)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_276
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_277), Mul_278)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 890 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_280 || Conv_283
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_281), Mul_282)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_284), Mul_285)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_286
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_287), Mul_288)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_289
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_290), Mul_291)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_292
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_293), Mul_294)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_296
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_297), Mul_298)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_299
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_300), Mul_301)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_302
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_303), Mul_304)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_305
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_306), Mul_307)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_308
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_309), Mul_310)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_311
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_312), Mul_313)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_314
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_315
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_316), Mul_317)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_318
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_319), Mul_320)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_321
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_322), Mul_323)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_324
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_325), Mul_326)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_327 || Conv_328
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(Sigmoid_329)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(Sigmoid_330)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 1062 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_332
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_333), Mul_334)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_335
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_336), Mul_337)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_338
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_339), Mul_340)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_341
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_342), Mul_343)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_344
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_345), Mul_346)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_347
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_348
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_349), Mul_350)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_351
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_352), Mul_353)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_354
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_355), Mul_356)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_357
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_358), Mul_359)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_360 || Conv_361
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(Sigmoid_362)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(Sigmoid_363)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 1104 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_365
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_366), Mul_367)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_368
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_369), Mul_370)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_371
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_372), Mul_373)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_374
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_375), Mul_376)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_377
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_378), Mul_379)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_380
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_381
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_382), Mul_383)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_384
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_385), Mul_386)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_387
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_388), Mul_389)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_390
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(PWN(Sigmoid_391), Mul_392)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Conv_393 || Conv_394
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(Sigmoid_395)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] PWN(Sigmoid_396)
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 1146 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Reshape_405
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Reshape_413
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Reshape_421
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 1158 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 1166 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] 1174 copy
+[12/23/2025-20:50:06] [I] [TRT] [GpuLayer] Transpose_423
+[12/23/2025-20:50:07] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +158, GPU +154, now: CPU 442, GPU 3005 (MiB)
+[12/23/2025-20:50:08] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +241, GPU +242, now: CPU 683, GPU 3247 (MiB)
+[12/23/2025-20:50:08] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/23/2025-20:59:16] [I] [TRT] Some tactics do not have sufficient workspace memory to run. Increasing workspace size may increase performance, please check verbose output.
+[12/23/2025-21:01:44] [I] [TRT] Detected 1 inputs and 1 output network tensors.
+[12/23/2025-21:01:45] [I] [TRT] Total Host Persistent Memory: 258576
+[12/23/2025-21:01:45] [I] [TRT] Total Device Persistent Memory: 2772992
+[12/23/2025-21:01:45] [I] [TRT] Total Scratch Memory: 0
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 2 MiB, GPU 175 MiB
+[12/23/2025-21:01:45] [I] [TRT] [BlockAssignment] Algorithm ShiftNTopDown took 265.673ms to assign 7 blocks to 243 nodes requiring 7106560 bytes.
+[12/23/2025-21:01:45] [I] [TRT] Total Activation Memory: 7106560
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +0, GPU +1, now: CPU 951, GPU 3119 (MiB)
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +1, now: CPU 951, GPU 3120 (MiB)
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in building engine: CPU +1, GPU +4, now: CPU 1, GPU 4 (MiB)
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 936, GPU 3122 (MiB)
+[12/23/2025-21:01:45] [I] [TRT] Loaded engine size: 4 MiB
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +1, GPU +0, now: CPU 948, GPU 3125 (MiB)
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +0, now: CPU 948, GPU 3125 (MiB)
+[12/23/2025-21:01:45] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +2, now: CPU 0, GPU 2 (MiB)
+[12/23/2025-21:01:45] [I] Engine built in 702.818 sec.
+&&&& PASSED TensorRT.trtexec [TensorRT v8201] # /usr/src/tensorrt/bin/trtexec --onnx=nano.onnx --saveEngine=nano.engine --workspace=256 --fp16 --buildOnly

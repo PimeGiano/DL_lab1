@@ -1,7 +1,4 @@
 """Evaluate the official raw-output YOLOX Tiny engine on a COCO split."""
-import json
-import time
-import resource
 from pathlib import Path
 
 import cv2
@@ -59,7 +56,7 @@ class Detector:
         cuda.memcpy_dtoh(self.output, self.dev_out)
         return self.output.copy()  # Postprocessing may overlap the next inference.
 
-    def postprocess(self, output, geometry):
+    def postprocess(self, output, geometry, with_scores=False):
         ratio, w, h = geometry
         rows = output.reshape(-1, 85)
         classes = rows[:, 5:].argmax(axis=1)
@@ -76,6 +73,7 @@ class Detector:
             ids = ids[np.argsort(-scores[ids])]
             while len(ids):
                 first = ids[0]
-                detections.append((int(category), boxes[first]))
+                item = (int(category), boxes[first])
+                detections.append(item + (float(scores[first]),) if with_scores else item)
                 ids = ids[1:][overlap(boxes[first], boxes[ids[1:]]) <= 0.45]
         return detections
