@@ -1,0 +1,6 @@
+__pycache__/
+*.part
+coco2017/
+val2017/
+*.engine
+~$*
